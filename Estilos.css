@@ -1,0 +1,342 @@
+/* IMPORTO TIPOGRAFIAS */
+ @font-face {
+  font-family: "Lobster-two";
+  src: url('Lobster_Two/LobsterTwo-Regular.ttf');
+ }
+
+ @font-face {
+  font-family: "Sacramento";
+  src: url('Sacramento/Sacramento-Regular.ttf');
+ }
+/* ------------------- */
+ /* ESTILOS PARA BODY */
+ /* ------------------- */
+ body {
+    font-family: 'Lobster-two', 'Sacramento', sans-serif;
+    
+ }
+
+ /* ====================== */
+ /* Estilos para el HEADER */
+ /* ====================== */
+ .mensaje-inicio {
+    background-color: #efeff9; 
+    text-align: center;
+    padding: 10px;
+    font-family: 'Lobster-two';
+ }
+
+ .contenedor-superior {
+    display: flex;
+    justify-content: space-between; /* separa logo y menú */
+    align-items: center;
+    padding: 15px 30px;
+ }
+
+ .logo img {
+    height: 80px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;       /* centra horizontalmente los enlaces */
+    align-items: center;           /* alinea verticalmente si hay altura */
+    flex-wrap: wrap;               /* permite que se acomode en varias líneas */
+    gap: 20px;                     /* espacio entre enlaces */
+    list-style: none;              /* quita viñetas en listas */
+    margin: 0;
+    padding: 0;
+    text-align: center;            /* útil si los enlaces tienen texto multilinea */
+
+}
+
+.menu a {
+    text-decoration: none;
+    /* le saco estilos por defecto de enlace */
+    color: #333;
+    font-family: 'Lobster-two';
+}
+
+.menu a:hover {
+    color: #b755e9;
+  /* cambaiar estilos al pasar con el cursor */
+    background-color: #fff;
+}
+
+/* ----------------------- */
+/* ESTILOS PRIMERA SECCION */
+/* ----------------------- */
+.presentacion {
+    background-image: url('Imagenes/Fondo.jpg');
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 400px;
+    color: #000;
+    text-align: center;
+    padding: 32px;
+    font-size: 20px;
+}
+
+.cuadrado-texto {
+    background-color: rgba(255, 250, 245, 0.7); /* fondo claro con opacidad */
+    padding: 36px;
+    border-radius: 12px;
+    max-width: 600px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* ---------------------------- */
+/* ESTILOS PARA SEGUNDA SECCION */
+/* ---------------------------- */
+.productos {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #e3fffd;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    font-family: 'Lobster-two', 'Sacramento', sans-serif;
+}
+
+.productos h2 {
+    font-size: 28px;
+    color: #c94f7c;
+    text-align: center;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #f2c1d1;
+    padding-bottom: 10px;
+}
+
+.productos-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.productos-grid a {
+    width: 30%;
+    background-color: #ffffff;
+    border: 1px solid #f0d5dc;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    text-decoration: none;
+    color: #444;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease;
+}
+
+.productos-grid a:hover {
+    transform: scale(1.03);
+    border-color: #d45a8e;
+}
+
+.productos-grid img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.productos-grid h3 {
+    font-size: 20px;
+    color: #d45a8e;
+    margin-bottom: 10px;
+}
+
+.productos-grid p {
+    font-size: 15px;
+}
+/* ------------------------------------- */
+/* ESTILOS A CONTENEDOR2 (seccion 2 y 3) */
+/* ------------------------------------- */
+.contenedor2 {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* ====================== */
+/* ESTILOS A LA ELEGINOS */
+/* ===================== */
+.porque-elegirnos {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #fff8f9;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    /* reflejo gris */
+    font-family: 'Lobster-two', 'Sacramento', sans-serif;
+}
+
+.porque-elegirnos h2 {
+    font-size: 28px;
+    color: #c94f7c;
+    text-align: center;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #f2c1d1;
+    padding-bottom: 10px;
+}
+
+.porque-elegirnos li {
+    font-size: 16px;
+    margin-bottom: 12px;
+    padding-left: 20px;
+    position: relative;
+    margin-bottom: 20px;
+  /* Separacion entre uno y otro */
+}
+
+/* ============================ */
+/* ESTILOS SECCION INFORMACION */
+/* ============================ */
+.informacion {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #fff8f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  font-family: 'Sacramento', sans-serif;
+}
+
+.informacion h2 {
+  font-size: 28px;
+  color: #c94f7c;
+  text-align: center;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #f2c1d1;
+  padding-bottom: 10px;
+  font-family: 'Lobster-two';
+}
+
+.informacion details {
+  margin-bottom: 20px;
+  border-bottom: 1px solid #f0d5dc;
+  padding-bottom: 12px;
+  font-family: 'Lobster-two';
+}
+
+.informacion summary {
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 18px;
+  color: #d45a8e;
+  padding: 8px 0;
+}
+
+.informacion summary:hover {
+  color: #b03b6f;
+}
+
+.informacion p {
+  margin-top: 10px;
+  font-size: 20px;
+  color: #444;
+  padding-left: 10px;
+  line-height: 1.5;
+}
+
+/* ================== */
+/* ESTILOS AL FOOTER */
+/* ================= */
+.redes-sociales .contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 16px;
+}
+
+.redes-sociales a {
+    font-size: 32px;
+    color: #000;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+
+.redes-sociales a:hover {
+    transform: scale(1.2);
+    color: #ecc9a6;
+}
+
+/* =================================== */
+/* MEDIA QUERIES para ser Responsive */
+/* ================================== */
+
+@media screen and (max-width: 800px) {
+    .menu {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .productos-grid a {
+        width: 45%;
+    }
+
+    .presentacion h2,
+    .productos h2,
+    .porque-elegirnos h2,
+    .informacion h2 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .cuadrado-texto p {
+        font-size: 16px;
+    }
+}
+
+ @media screen and (max-width: 500px) {
+    .mensaje-inicio p {
+        font-size: 14px;
+        text-align: center;
+        padding: 0.5rem;
+    }
+
+    .logo img {
+        width: 140px;
+    }
+
+    .menu a {
+        font-size: 16px;
+        padding: 0.5rem;
+    }
+
+    .productos-grid a {
+        width: 100%;
+    }
+
+    .presentacion h2,
+    .productos h2,
+    .porque-elegirnos h2,
+    .informacion h2 {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .cuadrado-texto p {
+        font-size: 15px;
+        padding: 1rem;
+    }
+
+    footer .redes-sociales .contenedor {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        padding: 20px 0;
+    }
+
+    .redes-sociales a {
+        font-size: 28px;
+    }
+}
